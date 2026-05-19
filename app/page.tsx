@@ -246,6 +246,14 @@ export default function Home() {
                   <option>本周末</option>
                   <option>电话沟通</option>
                 </select>
+                <select aria-label="期望到店时间">
+                  <option>期望到店时间</option>
+                  <option>10:00-12:00</option>
+                  <option>12:00-14:00</option>
+                  <option>14:00-16:00</option>
+                  <option>16:00-18:00</option>
+                  <option>18:00-20:00</option>
+                </select>
                 <button className="wide" type="button">提交预约</button>
               </form>
             </div>

@@ -629,6 +629,11 @@
       color-scheme: dark;
     }
 
+    .booking-form option {
+      color: #14333a;
+      background: var(--white);
+    }
+
     .booking-form .wide {
       grid-column: 1 / -1;
     }
@@ -1198,6 +1203,14 @@
               <option>明天</option>
               <option>本周末</option>
               <option>电话沟通</option>
+            </select>
+            <select aria-label="期望到店时间">
+              <option>期望到店时间</option>
+              <option>10:00-12:00</option>
+              <option>12:00-14:00</option>
+              <option>14:00-16:00</option>
+              <option>16:00-18:00</option>
+              <option>18:00-20:00</option>
             </select>
             <button class="wide" type="button">提交预约</button>
           </form>

@@ -622,6 +622,11 @@
       color-scheme: dark;
     }
 
+    .booking-form option {
+      color: #14333a;
+      background: var(--white);
+    }
+
     .booking-form .wide {
       grid-column: 1 / -1;
     }
